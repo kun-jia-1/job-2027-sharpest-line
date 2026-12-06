@@ -7,6 +7,8 @@ import os
 
 ENTRY = "By 2027, AI won't replace me as a writer — it will do my formatting, leaving me the one job it can't fake: a bad idea at midnight."
 
+assert len(ENTRY) <= 140, "entry exceeds the 140-character limit"
+
 def main():
     for directory in ("/output", "output"):
         try:
